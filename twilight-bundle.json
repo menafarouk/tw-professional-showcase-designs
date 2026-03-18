@@ -1,6 +1,6 @@
 {
     "name": {
-        "ar": "\u062a\u0635\u0627\u0645\u064a\u0645 \u0639\u0631\u0636 \u0627\u062d\u062a\u0631\u0627\u0641\u064a\u0629",
+        "ar": "تصاميم عرض احترافية",
         "en": "Professional Showcase Designs"
     },
     "description": {
@@ -10,5 +10,749 @@
     "author_email": "trezafaragalla@gmail.com",
     "support_url": "",
     "repository": "https://github.com/menafarouk/tw-professional-showcase-designs",
-    "components": []
+    "components": [
+        {
+            "name": "wide-banner",
+            "title": "بنر عريض",
+            "icon": "sicon-image",
+            "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=800&h=200&fit=crop",
+            "fields": [
+                {
+                    "id": "preview",
+                    "type": "image",
+                    "format": "image",
+                    "label": "معاينة العنصر",
+                    "description": "صورة بعرض الصفحة الكامل مع إمكانية إضافة رابط — يمكن تخصيص صورة مختلفة للجوال",
+                    "value": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=900&h=180&fit=crop",
+                    "required": false
+                },
+                {
+                    "id": "full_width",
+                    "type": "boolean",
+                    "icon": "sicon-expand",
+                    "title": {
+                        "ar": "عرض المحتوى بالعرض الكامل",
+                        "en": "Full Width Content"
+                    },
+                    "default": false
+                },
+                {
+                    "id": "background_color",
+                    "type": "string",
+                    "format": "color",
+                    "icon": "sicon-color-palette",
+                    "label": "لون خلفية البنر",
+                    "title": {
+                        "ar": "لون خلفية البنر",
+                        "en": "Banner Background Color"
+                    },
+                    "default": "#ffffff"
+                },
+                {
+                    "id": "image",
+                    "type": "string",
+                    "format": "image",
+                    "icon": "sicon-image",
+                    "label": "صورة البنر (ديسكتوب)",
+                    "title": {
+                        "ar": "صورة البنر (ديسكتوب)",
+                        "en": "Banner Image (Desktop)"
+                    },
+                    "default": ""
+                },
+                {
+                    "id": "image_mobile",
+                    "type": "string",
+                    "format": "image",
+                    "icon": "sicon-mobile",
+                    "label": "صورة البنر (جوال) — اختياري",
+                    "title": {
+                        "ar": "صورة البنر (جوال) — اختياري",
+                        "en": "Banner Image (Mobile) — optional"
+                    },
+                    "default": ""
+                },
+                {
+                    "id": "link",
+                    "type": "string",
+                    "format": "url",
+                    "icon": "sicon-link",
+                    "label": "رابط البنر عند الضغط عليه",
+                    "title": {
+                        "ar": "رابط البنر عند الضغط عليه",
+                        "en": "Banner Click Link"
+                    },
+                    "default": ""
+                },
+                {
+                    "id": "custom_css",
+                    "type": "string",
+                    "format": "code",
+                    "icon": "sicon-code",
+                    "label": "كود CSS مخصص لتعديل التصميم",
+                    "title": {
+                        "ar": "كود CSS مخصص لتعديل التصميم",
+                        "en": "Custom CSS"
+                    },
+                    "default": ""
+                }
+            ]
+        },
+        {
+            "name": "hero-section",
+            "title": "القسم الرئيسي",
+            "icon": "sicon-layout-columns",
+            "image": "https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&h=400&fit=crop",
+            "fields": [
+                {
+                    "id": "preview",
+                    "type": "image",
+                    "format": "image",
+                    "label": "معاينة العنصر",
+                    "description": "قسم رئيسي يعرض صورة ونصاً وزراً في صفين — الصورة على اليمين أو اليسار",
+                    "value": "https://images.unsplash.com/photo-1551434678-e076c223a692?w=900&h=360&fit=crop",
+                    "required": false
+                },
+                {
+                    "id": "full_width",
+                    "type": "boolean",
+                    "icon": "sicon-expand",
+                    "title": {
+                        "ar": "عرض المحتوى بالعرض الكامل",
+                        "en": "Full Width Content"
+                    },
+                    "default": false
+                },
+                {
+                    "id": "swap",
+                    "type": "boolean",
+                    "icon": "sicon-arrows-swap",
+                    "title": {
+                        "ar": "عكس موضع الصورة والنص",
+                        "en": "Swap Image & Text Position"
+                    },
+                    "default": false
+                },
+                {
+                    "id": "image",
+                    "type": "string",
+                    "format": "image",
+                    "icon": "sicon-image",
+                    "label": "صورة القسم (تظهر جانب النص)",
+                    "title": {
+                        "ar": "صورة القسم (تظهر جانب النص)",
+                        "en": "Section Image (displayed beside the text)"
+                    },
+                    "default": ""
+                },
+                {
+                    "id": "title",
+                    "type": "string",
+                    "format": "text",
+                    "icon": "sicon-format-text-alt",
+                    "label": "العنوان الرئيسي",
+                    "title": {
+                        "ar": "العنوان الرئيسي",
+                        "en": "Main Title"
+                    },
+                    "default": ""
+                },
+                {
+                    "id": "description",
+                    "type": "string",
+                    "format": "textarea",
+                    "icon": "sicon-paragraph",
+                    "label": "النص التوضيحي",
+                    "title": {
+                        "ar": "النص التوضيحي",
+                        "en": "Description Text"
+                    },
+                    "default": ""
+                },
+                {
+                    "id": "button_text",
+                    "type": "string",
+                    "format": "text",
+                    "icon": "sicon-cursor-click",
+                    "label": "نص الزر",
+                    "title": {
+                        "ar": "نص الزر",
+                        "en": "Button Text"
+                    },
+                    "default": ""
+                },
+                {
+                    "id": "button_link",
+                    "type": "string",
+                    "format": "url",
+                    "icon": "sicon-link",
+                    "label": "رابط الزر عند الضغط عليه",
+                    "title": {
+                        "ar": "رابط الزر عند الضغط عليه",
+                        "en": "Button Link"
+                    },
+                    "default": ""
+                },
+                {
+                    "id": "title_color",
+                    "type": "string",
+                    "format": "color",
+                    "icon": "sicon-color-palette",
+                    "label": "لون العنوان الرئيسي",
+                    "title": {
+                        "ar": "لون العنوان الرئيسي",
+                        "en": "Title Color"
+                    },
+                    "default": "#222222"
+                },
+                {
+                    "id": "description_color",
+                    "type": "string",
+                    "format": "color",
+                    "icon": "sicon-color-palette",
+                    "label": "لون النص التوضيحي",
+                    "title": {
+                        "ar": "لون النص التوضيحي",
+                        "en": "Description Color"
+                    },
+                    "default": "#444444"
+                },
+                {
+                    "id": "button_text_color",
+                    "type": "string",
+                    "format": "color",
+                    "icon": "sicon-color-palette",
+                    "label": "لون نص الزر",
+                    "title": {
+                        "ar": "لون نص الزر",
+                        "en": "Button Text Color"
+                    },
+                    "default": "#ffffff"
+                },
+                {
+                    "id": "button_bg_color",
+                    "type": "string",
+                    "format": "color",
+                    "icon": "sicon-color-palette",
+                    "label": "لون خلفية الزر",
+                    "title": {
+                        "ar": "لون خلفية الزر",
+                        "en": "Button Background Color"
+                    },
+                    "default": "#6B3FA0"
+                },
+                {
+                    "id": "background_color",
+                    "type": "string",
+                    "format": "color",
+                    "icon": "sicon-color-palette",
+                    "label": "لون خلفية القسم",
+                    "title": {
+                        "ar": "لون خلفية القسم",
+                        "en": "Section Background Color"
+                    },
+                    "default": "#DAD5E7"
+                },
+                {
+                    "id": "custom_css",
+                    "type": "string",
+                    "format": "code",
+                    "icon": "sicon-code",
+                    "label": "كود CSS مخصص لتعديل التصميم",
+                    "title": {
+                        "ar": "كود CSS مخصص لتعديل التصميم",
+                        "en": "Custom CSS"
+                    },
+                    "default": ""
+                }
+            ]
+        },
+        {
+            "name": "banners-collection",
+            "title": "مجموعة بنرات",
+            "icon": "sicon-layout-grid",
+            "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=800&h=300&fit=crop",
+            "fields": [
+                {
+                    "id": "preview",
+                    "type": "image",
+                    "format": "image",
+                    "label": "معاينة العنصر",
+                    "description": "من 1 إلى 3 بنرات في صف واحد — بنر واحد يأخذ العرض كاملاً، واثنان يتقاسمان المساحة، وثلاثة بالتساوي",
+                    "value": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=900&h=280&fit=crop",
+                    "required": false
+                },
+                {
+                    "id": "full_width",
+                    "type": "boolean",
+                    "icon": "sicon-expand",
+                    "title": {
+                        "ar": "عرض المحتوى بالعرض الكامل",
+                        "en": "Full Width Content"
+                    },
+                    "default": false
+                },
+                {
+                    "id": "background_color",
+                    "type": "string",
+                    "format": "color",
+                    "icon": "sicon-color-palette",
+                    "label": "لون خلفية المجموعة",
+                    "title": {
+                        "ar": "لون خلفية المجموعة",
+                        "en": "Collection Background Color"
+                    },
+                    "default": "#ffffff"
+                },
+                {
+                    "id": "banners",
+                    "type": "collection",
+                    "format": "collection",
+                    "icon": "sicon-layout-grid",
+                    "label": "البنرات (بحد أقصى 3)",
+                    "value": [],
+                    "required": false,
+                    "minLength": 1,
+                    "maxLength": 3,
+                    "item_label": "بنر",
+                    "fields": [
+                        {
+                            "id": "banners.image",
+                            "type": "string",
+                            "format": "image",
+                            "icon": "sicon-image",
+                            "label": "صورة البنر",
+                            "value": null,
+                            "required": true
+                        },
+                        {
+                            "id": "banners.link",
+                            "type": "string",
+                            "format": "url",
+                            "icon": "sicon-link",
+                            "label": "رابط البنر عند الضغط عليه",
+                            "value": null,
+                            "required": false
+                        }
+                    ]
+                },
+                {
+                    "id": "custom_css",
+                    "type": "string",
+                    "format": "code",
+                    "icon": "sicon-code",
+                    "label": "كود CSS مخصص لتعديل التصميم",
+                    "title": {
+                        "ar": "كود CSS مخصص لتعديل التصميم",
+                        "en": "Custom CSS"
+                    },
+                    "default": ""
+                }
+            ]
+        },
+        {
+            "name": "royal-cats",
+            "title": "تصنيفات احترافية",
+            "icon": "sicon-store",
+            "image": "https://images.unsplash.com/photo-1607082349566-187342175e2f?w=800&h=300&fit=crop",
+            "fields": [
+                {
+                    "id": "preview",
+                    "type": "image",
+                    "format": "image",
+                    "label": "معاينة العنصر",
+                    "description": "سلايدر تصنيفات احترافي — كل تصنيف يعرض صورة واسم مع إمكانية تخصيص الألوان والأشكال",
+                    "value": "https://images.unsplash.com/photo-1607082349566-187342175e2f?w=900&h=280&fit=crop",
+                    "required": false
+                },
+                {
+                    "id": "switchwide",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "عرض المحتوى بالعرض الكامل",
+                    "icon": "sicon-expand",
+                    "value": false,
+                    "required": false
+                },
+                {
+                    "id": "title",
+                    "type": "string",
+                    "icon": "sicon-format-text-alt",
+                    "label": "العنوان الرئيسي للقسم",
+                    "value": "أقسام المتجر",
+                    "required": false,
+                    "format": "text",
+                    "placeholder": "يمكنك إضافة عنوان رئيسي هنا",
+                    "minLength": 0,
+                    "maxLength": 100
+                },
+                {
+                    "id": "customtitlefc",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "تخصيص لون عنوان القسم",
+                    "icon": "sicon-toggle-off",
+                    "value": false,
+                    "required": false
+                },
+                {
+                    "id": "seccontenttitlec",
+                    "type": "string",
+                    "format": "color",
+                    "inputType": "color",
+                    "label": "لون عنوان القسم",
+                    "icon": "sicon-format-fill",
+                    "value": "#000000",
+                    "required": false,
+                    "conditions": [
+                        {
+                            "id": "customtitlefc",
+                            "operation": "=",
+                            "value": true
+                        }
+                    ]
+                },
+                {
+                    "id": "radiuscontent",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "شكل ورقة شجر للبطاقة بدلاً من المستطيل",
+                    "icon": "sicon-toggle-off",
+                    "value": false,
+                    "required": false
+                },
+                {
+                    "id": "radiuscontentcat",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "صورة التصنيف دائرية بدلاً من مربعة",
+                    "icon": "sicon-toggle-off",
+                    "value": false,
+                    "required": false
+                },
+                {
+                    "id": "custombg",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "تخصيص لون خلفية القسم",
+                    "icon": "sicon-toggle-off",
+                    "value": false,
+                    "required": false
+                },
+                {
+                    "id": "secbgc",
+                    "type": "string",
+                    "format": "color",
+                    "inputType": "color",
+                    "label": "لون خلفية القسم",
+                    "icon": "sicon-format-fill",
+                    "value": "#ffffff",
+                    "required": false,
+                    "conditions": [
+                        {
+                            "id": "custombg",
+                            "operation": "=",
+                            "value": true
+                        }
+                    ]
+                },
+                {
+                    "id": "custombgctwo",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "إضافة تدرج لوني لخلفية القسم",
+                    "icon": "sicon-toggle-off",
+                    "value": false,
+                    "required": false,
+                    "conditions": [
+                        {
+                            "id": "custombg",
+                            "operation": "=",
+                            "value": true
+                        }
+                    ]
+                },
+                {
+                    "id": "secbgctwo",
+                    "type": "string",
+                    "format": "color",
+                    "inputType": "color",
+                    "label": "لون التدرج الثاني للخلفية",
+                    "icon": "sicon-format-fill",
+                    "value": "#ffffff",
+                    "required": false,
+                    "conditions": [
+                        {
+                            "id": "custombgctwo",
+                            "operation": "=",
+                            "value": true
+                        }
+                    ]
+                },
+                {
+                    "id": "customfc",
+                    "type": "boolean",
+                    "format": "switch",
+                    "label": "تخصيص لون اسم التصنيف",
+                    "icon": "sicon-toggle-off",
+                    "value": false,
+                    "required": false
+                },
+                {
+                    "id": "seccontentc",
+                    "type": "string",
+                    "format": "color",
+                    "inputType": "color",
+                    "label": "لون اسم التصنيف",
+                    "icon": "sicon-format-fill",
+                    "value": "#000000",
+                    "required": false,
+                    "conditions": [
+                        {
+                            "id": "customfc",
+                            "operation": "=",
+                            "value": true
+                        }
+                    ]
+                },
+                {
+                    "id": "links",
+                    "type": "collection",
+                    "format": "collection",
+                    "required": true,
+                    "minLength": 1,
+                    "maxLength": 100,
+                    "label": "قائمة التصنيفات",
+                    "item_label": "تصنيف",
+                    "value": [],
+                    "fields": [
+                        {
+                            "id": "links.image",
+                            "type": "string",
+                            "format": "image",
+                            "label": "صورة التصنيف (250×250 بكسل)",
+                            "description": "المقاس المناسب للصورة هو 250×250 بكسل",
+                            "icon": "sicon-image",
+                            "value": null,
+                            "required": false
+                        },
+                        {
+                            "id": "links.title",
+                            "type": "string",
+                            "icon": "sicon-format-text-alt",
+                            "label": "اسم التصنيف",
+                            "value": null,
+                            "required": false,
+                            "format": "text",
+                            "placeholder": "أدخل اسم التصنيف هنا...",
+                            "minLength": 2,
+                            "maxLength": 80
+                        },
+                        {
+                            "id": "links.url",
+                            "type": "items",
+                            "icon": "sicon-link",
+                            "label": "رابط التصنيف عند الضغط عليه",
+                            "value": [],
+                            "required": false,
+                            "format": "variable-list",
+                            "searchable": true,
+                            "source": "custom",
+                            "sources": [
+                                { "label": "منتج",              "key": "products",        "value": "products" },
+                                { "label": "تصنيف",             "key": "categories",      "value": "categories" },
+                                { "label": "ماركة تجارية",      "key": "brands",          "value": "brands" },
+                                { "label": "صفحة تعريفية",      "key": "pages",           "value": "pages" },
+                                { "label": "مقالة",             "key": "blog_articles",   "value": "blog_articles" },
+                                { "label": "تصنيف المدونة",     "key": "blog_categories", "value": "blog_categories" },
+                                { "label": "التخفيضات",         "key": "offers_link",     "value": "offers_link" },
+                                { "label": "الماركات التجارية", "key": "brands_link",     "value": "brands_link" },
+                                { "label": "المدونة",           "key": "blog_link",       "value": "blog_link" },
+                                { "label": "رابط خارجي",        "key": "custom",          "value": "custom" }
+                            ]
+                        },
+                        {
+                            "id": "bgimage",
+                            "type": "string",
+                            "format": "image",
+                            "label": "صورة خلفية لبطاقة التصنيف (اختياري)",
+                            "description": "اتركه فارغاً إذا لم تحتاج صورة خلفية للتصنيف",
+                            "icon": "sicon-image",
+                            "value": null,
+                            "required": false
+                        },
+                        {
+                            "id": "links.custombgcs",
+                            "type": "boolean",
+                            "format": "switch",
+                            "label": "تخصيص لون خلفية بطاقة التصنيف",
+                            "description": "عند عدم التفعيل تظهر البطاقة بدون خلفية (شفافة)",
+                            "icon": "sicon-toggle-off",
+                            "value": false,
+                            "required": false
+                        },
+                        {
+                            "id": "links.custombgc",
+                            "type": "string",
+                            "format": "color",
+                            "inputType": "color",
+                            "label": "لون خلفية بطاقة التصنيف",
+                            "icon": "sicon-format-fill",
+                            "value": "#ffffff",
+                            "required": false,
+                            "conditions": [
+                                {
+                                    "id": "links.custombgcs",
+                                    "value": true,
+                                    "operation": "=",
+                                    "value_index": ".",
+                                    "collection_id": "links"
+                                }
+                            ]
+                        },
+                        {
+                            "id": "links.custombgcstwo",
+                            "type": "boolean",
+                            "format": "switch",
+                            "label": "إضافة تدرج لوني لخلفية البطاقة",
+                            "icon": "sicon-toggle-off",
+                            "value": false,
+                            "required": false,
+                            "conditions": [
+                                {
+                                    "id": "links.custombgcs",
+                                    "value": true,
+                                    "operation": "=",
+                                    "value_index": ".",
+                                    "collection_id": "links"
+                                }
+                            ]
+                        },
+                        {
+                            "id": "links.custombgctwo",
+                            "type": "string",
+                            "format": "color",
+                            "inputType": "color",
+                            "label": "لون التدرج الثاني لخلفية البطاقة",
+                            "icon": "sicon-format-fill",
+                            "value": "#ffffff",
+                            "required": false,
+                            "conditions": [
+                                {
+                                    "id": "links.custombgcstwo",
+                                    "value": true,
+                                    "operation": "=",
+                                    "value_index": ".",
+                                    "collection_id": "links"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "photos-slider",
+            "title": "سلايدر الصور",
+            "icon": "sicon-play-circle",
+            "image": "https://images.unsplash.com/photo-1504805572947-34fad45aed93?w=800&h=300&fit=crop",
+            "fields": [
+                {
+                    "id": "preview",
+                    "type": "image",
+                    "format": "image",
+                    "label": "معاينة العنصر",
+                    "description": "معرض صور متحرك يعرض الصور بشكل متسلسل تلقائياً مع أزرار التنقل — يدعم حتى 10 شرائح",
+                    "value": "https://images.unsplash.com/photo-1504805572947-34fad45aed93?w=900&h=280&fit=crop",
+                    "required": false
+                },
+                {
+                    "id": "full_width",
+                    "type": "boolean",
+                    "icon": "sicon-expand",
+                    "title": {
+                        "ar": "عرض المحتوى بالعرض الكامل",
+                        "en": "Full Width Content"
+                    },
+                    "default": false
+                },
+                {
+                    "id": "background_color",
+                    "type": "string",
+                    "format": "color",
+                    "icon": "sicon-color-palette",
+                    "label": "لون خلفية السلايدر",
+                    "title": {
+                        "ar": "لون خلفية السلايدر",
+                        "en": "Slider Background Color"
+                    },
+                    "default": "#ffffff"
+                },
+                {
+                    "id": "slides",
+                    "type": "collection",
+                    "format": "collection",
+                    "required": true,
+                    "minLength": 1,
+                    "maxLength": 10,
+                    "label": "شرائح السلايدر",
+                    "item_label": "صورة",
+                    "value": [],
+                    "fields": [
+                        {
+                            "type": "string",
+                            "icon": "sicon-image",
+                            "value": null,
+                            "id": "slides.image",
+                            "label": "صورة الشريحة",
+                            "format": "image",
+                            "required": true,
+                            "placeholder": null,
+                            "description": "المقاس المناسب للصورة هو 1200×300 بكسل",
+                            "settings": {
+                                "height": 300,
+                                "width": 1200
+                            }
+                        },
+                        {
+                            "type": "items",
+                            "icon": "sicon-link",
+                            "label": "رابط الشريحة عند الضغط عليها",
+                            "id": "slides.url",
+                            "value": null,
+                            "description": null,
+                            "required": false,
+                            "format": "variable-list",
+                            "searchable": true,
+                            "source": "custom",
+                            "sources": [
+                                { "label": "منتج",              "key": "products",        "value": "products" },
+                                { "label": "تصنيف",             "key": "categories",      "value": "categories" },
+                                { "label": "ماركة تجارية",      "key": "brands",          "value": "brands" },
+                                { "label": "صفحة تعريفية",      "key": "pages",           "value": "pages" },
+                                { "label": "مقالة",             "key": "blog_articles",   "value": "blog_articles" },
+                                { "label": "تصنيف المدونة",     "key": "blog_categories", "value": "blog_categories" },
+                                { "label": "التخفيضات",         "key": "offers_link",     "value": "offers_link" },
+                                { "label": "الماركات التجارية", "key": "brands_link",     "value": "brands_link" },
+                                { "label": "المدونة",           "key": "blog_link",       "value": "blog_link" },
+                                { "label": "رابط خارجي",        "key": "custom",          "value": "custom" }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "custom_css",
+                    "type": "string",
+                    "format": "code",
+                    "icon": "sicon-code",
+                    "label": "كود CSS مخصص لتعديل التصميم",
+                    "title": {
+                        "ar": "كود CSS مخصص لتعديل التصميم",
+                        "en": "Custom CSS"
+                    },
+                    "default": ""
+                }
+            ]
+        }
+    ]
 }
